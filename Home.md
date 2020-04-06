@@ -1,1 +1,1 @@
-[api文档](api.md)
+[api文档](api)
