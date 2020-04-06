@@ -18,7 +18,7 @@
 ```json
 {
     "code": 0, //0表示成功，其他表示失败
-    "errMsg": "", //错误信息
+    "message": "", //错误信息
     "data": {
         "access_token": "", //身份票据，发起其他请求时带上这个
         "token_type": "Bearer",
@@ -44,7 +44,7 @@
 ```json
 {
     "code": 0, //0表示成功，其他表示失败
-    "errMsg": "", //错误信息
+    "message": "", //错误信息
     "data": {
         "access_token": "", //身份票据，发起其他请求时带上这个
         "token_type": "Bearer",
