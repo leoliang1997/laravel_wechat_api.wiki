@@ -7,8 +7,7 @@
 ```json
 {
     "code": "sdfsdf", //调wx.login()获取的参数
-    "uid": 12345, //学号
-    "username": "xxxx", //姓名
+    "name": "xxxx", //姓名
     "identity": 0, //0.学生 1.老师
 }
 ```
