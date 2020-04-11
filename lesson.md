@@ -1,6 +1,6 @@
 1. 老师创建课程
 
-- URL: api/create-lesson
+- URL: api/create
 - 请求方式: POST
 - 请求参数:
 
@@ -60,7 +60,7 @@
 
 3. 学生加入课程
 
-- URL: api/join-lesson
+- URL: api/join
 - 请求方式: POST
 - 请求参数:
 
