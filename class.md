@@ -1,0 +1,154 @@
+1. 老师创建课程
+
+- URL: api/create-lesson
+- 请求方式: POST
+- 请求参数:
+
+```json
+{
+    "name": "", //课程名
+}
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": []
+}
+```
+
+2.学生查看课程列表
+
+- URL: api/lesson-list
+- 请求方式: GET
+- 请求参数:
+
+```json
+{
+    "keyword": "", //课程搜索关键字，没有则是全部
+    "page": 0, //当前页
+    "page_size": 20//每页大小
+}
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": {
+        "page": {
+            "page": 0,
+            "page_size": 20,
+            "page_count": 2, //共有多少页
+            "total_count": 100 //共有多少条记录
+        },
+        "list": [
+            {
+                "cid": 1, //课程id
+                "name": "", //课程名称
+                "is_join": 0, //是否已经加入该课程 0.未加入 1.已加入
+            }
+        ]
+    }
+}
+```
+
+3. 学生加入课程
+
+- URL: api/join
+- 请求方式: POST
+- 请求参数:
+
+```json
+{
+    "cid": 1, //课程id
+}
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": []
+}
+```
+
+4. 老师/学生查看自己加入/创建的课程
+
+- URL: api/my-lesson
+- 请求方式: GET
+- 请求参数:
+
+```json
+{
+    "page": 0, //当前页
+    "page_size": 20//每页大小
+}
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": {
+        "page": {
+            "page": 0,
+            "page_size": 20,
+            "page_count": 2, //共有多少页
+            "total_count": 100 //共有多少条记录
+        },
+        "list": [
+            {
+                "cid": 1, //课程id
+                "name": "" //课程名称
+            }
+        ]
+    }
+}
+```
+
+5. 老师查看加入课程的学生名单
+
+- URL: api/student-list
+- 请求方式: GET
+- 请求参数:
+
+```json
+{
+    "cid": "", //课程ID
+    "page": 0, //当前页
+    "page_size": 20//每页大小
+}
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": {
+        "page": {
+            "page": 0,
+            "page_size": 20,
+            "page_count": 2, //共有多少页
+            "total_count": 100 //共有多少条记录
+        },
+        "list": [
+            {
+                "name": "", //学生名称
+                "uid": 0, //学生id
+            }
+        ]
+    }
+}
+```
