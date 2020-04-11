@@ -60,7 +60,7 @@
 
 3. 学生加入课程
 
-- URL: api/join
+- URL: api/join-lesson
 - 请求方式: POST
 - 请求参数:
 
