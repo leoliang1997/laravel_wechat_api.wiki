@@ -16,7 +16,7 @@
 {
     "code": 0,
     "message": "",
-    "data": {"cid" => ""}
+    "data": {"cid": ""}
 }
 ```
 
