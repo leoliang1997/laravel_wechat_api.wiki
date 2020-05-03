@@ -349,3 +349,154 @@
     "data": []
 }
 ```
+
+13.随机点名
+
+- URL: api/roll-call
+- 请求方式: GET
+- 请求参数:
+
+```json
+    "cid": "",
+    "num": 10, //点名数量
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": {
+        "list": [
+            {
+                "uid": "",
+                "name": ""
+            }
+        ]
+    }
+}
+```
+
+14. 课堂答疑状态
+
+- URL: api/qa-status
+- 请求方式: GET
+- 请求参数:
+
+```json
+{
+    "cid": "",
+}
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": {"status": 0} //0.未答疑 1.正在答疑
+}
+```
+
+15. 开始答疑
+
+- URL: api/start-qa
+- 请求方式: POST
+- 请求参数:
+
+```json
+{
+    "cid": "",
+}
+```
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": []
+}
+```
+
+16.结束答疑
+
+- URL: api/end-qa
+- 请求方式: POST
+- 请求参数:
+
+```json
+{
+    "cid": "",
+}
+```
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": []
+}
+```
+
+17. 问题列表
+
+- URL: api/question-list
+- 请求方式: GET
+- 请求参数:
+
+```json
+{
+    "cid": "",
+    "page": 0,
+    "page_size": 20
+}
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": {
+        "page": {
+            "page": 0,
+            "page_size": 20,
+            "page_count": 2, //共有多少页
+            "total_count": 100 //共有多少条记录
+        },
+        "list": [
+            {
+                "uid": "s12121", //学生id
+                "name": "", //学生姓名
+                "question": "" //问题描述
+            }
+        ]
+    }
+}
+```
+
+18.学生提问
+
+- URL:api/ask-question
+- 请求方式 POST
+- 请求参数
+
+```json
+{
+    "cid": "",
+    "question": ""
+}
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": []
+}
+```
