@@ -304,3 +304,48 @@
     "data": {"status": 1} //0.未签到 1.正在签到
 }
 ```
+
+11.删除课程
+
+- URL: api/delete
+- 请求方式: POST
+- 请求参数:
+
+```json
+{
+    "cid": ""
+}
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": []
+}
+```
+
+12.删除学生
+
+- URL: api/delete-student
+- 请求方式: POST
+- 请求参数:
+
+```json
+{
+    "cid": "",
+    "uid": ""
+}
+```
+
+- 响应数据
+
+```json
+{
+    "code": 0,
+    "message": "",
+    "data": []
+}
+```
